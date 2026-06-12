@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+<title>Teste Grátis IPTV</title>
+
+<style>
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Trava a tela para não ter rolagem */
+html, body {
+    height: 100%;
+    overflow: hidden;
+    background: #000;
+}
+
+body {
+    color: #fff;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 4vh 5vw; 
+}
+
+.container {
+    max-width: 500px;
+    margin: auto;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly; 
+    align-items: center;
+}
+
+/* Títulos grandes e impactantes */
+h1 {
+    font-size: 7.5vw;
+    font-weight: 900;
+    color: #00ff66;
+    line-height: 1.2;
+    letter-spacing: 0.5px;
+}
+
+.subtitulo {
+    font-size: 4.5vw;
+    color: #fff;
+    margin-top: 1.5vh;
+    font-weight: bold;
+}
+
+.subtitulo span {
+    color: #00ff66;
+}
+
+/* Caixa do UFC */
+.ufc {
+    border: 2px solid #155e2d;
+    border-radius: 18px;
+    padding: 2.5vh 4vw;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.ufc h2 {
+    color: #00ff66;
+    font-size: 5.5vw;
+    font-weight: 900;
+    margin-bottom: 2vh;
+}
+
+.ufc p {
+    font-size: 4.2vw;
+    font-weight: bold;
+    margin: 1.2vh 0;
+    color: #e0e0e0;
+}
+
+/* Lista de categorias */
+.grade {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5vh;
+}
+
+.item {
+    font-size: 4.5vw;
+    font-weight: bold;
+    color: #fff;
+}
+
+/* Dispositivos e suporte */
+.dispositivos {
+    font-size: 4vw;
+    font-weight: 900;
+    line-height: 1.5;
+    color: #fff;
+    padding: 0 2vw;
+}
+
+.suporte {
+    font-size: 3.8vw;
+    color: #666;
+    font-weight: bold;
+}
+
+/* ÁREA DO BOTÃO MAXIMIZADO COM ANIMAÇÃO */
+.whatsapp-fixed {
+    width: 100%;
+    padding: 0 2vw; /* Dá um recuo nas laterais para o efeito de zoom não cortar */
+}
+
+.botao {
+    display: block;
+    background: #00e05c;
+    color: #000;
+    text-decoration: none;
+    font-size: 6vw; /* Letra maior para preencher bem o botão */
+    font-weight: 900;
+    padding: 2.8vh 2vw; /* Altura generosa para o botão ficar bem robusto */
+    border-radius: 18px;
+    text-align: center;
+    text-transform: uppercase;
+    box-shadow: 0 0 25px rgba(0, 224, 92, 0.6);
+    
+    /* Ativa o efeito pulsante contínuo */
+    animation: pulsarBotao 1.2s infinite ease-in-out;
+}
+
+/* Definição da animação de pulsação (Efeito Zoom + Brilho) */
+@keyframes pulsarBotao {
+    0% {
+        transform: scale(1);
+        box-shadow: 0 0 20px rgba(0, 224, 92, 0.5);
+    }
+    50% {
+        transform: scale(1.04); /* Cresce levemente */
+        box-shadow: 0 0 35px rgba(0, 224, 92, 0.8); /* Brilha mais forte */
+    }
+    100% {
+        transform: scale(1);
+        box-shadow: 0 0 20px rgba(0, 224, 92, 0.5);
+    }
+}
+
+/* Ajustes para telas maiores como tablets */
+@media(min-width: 480px) {
+    h1 { font-size: 34px; }
+    .subtitulo { font-size: 20px; }
+    .ufc h2 { font-size: 24px; }
+    .ufc p { font-size: 18px; }
+    .item { font-size: 18px; }
+    .dispositivos { font-size: 16px; }
+    .suporte { font-size: 14px; }
+    .botao { font-size: 24px; padding: 22px; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div>
+        <h1>FILMES • SÉRIES • TV AO VIVO</h1>
+        <p class="subtitulo">Mais de <span>22.000 filmes</span>, <span>5.000 séries</span> e <span>2.000 canais ao vivo</span></p>
+    </div>
+
+    <div class="ufc">
+        <h2>🥊 UFC AO VIVO </h2>
+        <p>✔ Card Preliminar + Principal</p>
+        <p>✔ UFC Fight Night</p>
+        <p>✔ Eventos especiais inclusos(CASA BRANCA)</p>
+        <p>✔ Sem travamentos</p>
+    </div>
+
+    <div class="grade">
+        <div class="item">⚽ Futebol ao vivo</div>
+        <div class="item">📺 Novelas atualizadas</div>
+        <div class="item">🎬 Lançamentos e clássicos</div>
+        <div class="item">📡 Canais fechados </div>
+    </div>
+
+    <div class="dispositivos">
+        ✔ Smart TV • ✔ Roku TV • ✔ Android TV • ✔ TV Box <br>
+        • ✔ Android • ✔ iPhone • ✔ PC
+    </div>
+
+    <div class="suporte">
+        Suporte rápido e confiável
+    </div>
+
+    <div class="whatsapp-fixed">
+        <a class="botao" 
+           href="https://wa.me/5582987406710?text=Opa%2C%20quero%20realizar%20o%20teste%20e%20garantir%20minha%20vaga%20assim%20que%20poss%C3%ADvel." 
+           target="_blank">
+            FALAR COMIGO AQUI
+        </a>
+    </div>
+
+</div>
+
+</body>
+</html>
